@@ -9,7 +9,7 @@
 * I want the computer to fire a random shot
 * I want the computer to place its ships at random
 
-##Result
+## Result
 As a Player I want to know whether or not my attack was successful so I can plan my subsequent attacks
 * I would like to set the attack status based off an attack and view what that status is
 * I would like to see the location of my attempted attack
