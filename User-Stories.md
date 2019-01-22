@@ -6,6 +6,7 @@
 * I want to explicitly request that I am ready to begin playing after placing my battleships.
 
 ## Game
+As a user I want to play the computer so that I don't have to find someone else to play with.
 * I want the computer to fire a random shot
 * I want the computer to place its ships at random
 
