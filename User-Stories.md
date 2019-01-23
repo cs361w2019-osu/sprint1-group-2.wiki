@@ -20,4 +20,4 @@ As a Player I want to know whether or not my attack was successful so I can plan
 As a player I want a clear and intuitive UI for the board so that my experience is as smooth as possible.
 * I want the rows and columns to be clearly labeled
 * I want a label across the top so that I know what game I'm playing
-* I want the board to be neatly divided into even spaces to look as clean as possible
+* I want the board to be neatly divided into even spaces
