@@ -1,1 +1,1 @@
- [[sprint1-group-2/Scan0007.jpg]]   
+ [[Scan0007.jpg]]   
