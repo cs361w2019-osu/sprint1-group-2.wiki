@@ -5,3 +5,7 @@ Justin 3. ![](https://github.com/cs361w2019-osu/sprint1-group-2/blob/master/imag
 Hunter ![](https://i.imgur.com/lclDDdQ.jpg)
        ![](https://i.imgur.com/kKXMyJG.jpg)
        ![](https://i.imgur.com/uxuwOP9.jpg)
+
+Connor 1. ![](https://github.com/cs361w2019-osu/sprint1-group-2/blob/master/images/illegalMove.jpg)
+Connor 2. ![](https://github.com/cs361w2019-osu/sprint1-group-2/blob/master/images/middleOfGame.jpg)
+Connor 3. ![](https://github.com/cs361w2019-osu/sprint1-group-2/blob/master/images/newGame.jpg)
