@@ -9,3 +9,7 @@ Hunter ![](https://i.imgur.com/lclDDdQ.jpg)
 Connor 1. ![](https://github.com/cs361w2019-osu/sprint1-group-2/blob/master/images/illegalMove.jpg)
 Connor 2. ![](https://github.com/cs361w2019-osu/sprint1-group-2/blob/master/images/middleOfGame.jpg)
 Connor 3. ![](https://github.com/cs361w2019-osu/sprint1-group-2/blob/master/images/newGame.jpg)
+
+Race 1. ![](https://github.com/cs361w2019-osu/sprint1-group-2/blob/master/images/Race1.jpg)
+Race 2. ![](https://github.com/cs361w2019-osu/sprint1-group-2/blob/master/images/Race2.jpg)
+Race 3. ![](https://github.com/cs361w2019-osu/sprint1-group-2/blob/master/images/Race3.jpg)
