@@ -1,1 +1,1 @@
-input our ideas for design
+We will be working on a 16:9 desktop screen through a web interface using mouse controls to place ships, fire, start game, and confirm all alerts.
