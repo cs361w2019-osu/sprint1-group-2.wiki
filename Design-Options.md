@@ -16,5 +16,7 @@ Race 3. ![](https://github.com/cs361w2019-osu/sprint1-group-2/blob/master/images
 
 Top 3:
 Race 2 - mid game
+
 Connor 1 - Alerts/Win
+
 Justin 1 - new game
