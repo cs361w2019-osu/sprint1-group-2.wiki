@@ -1,1 +1,0 @@
- [[sprint1-group-2/images/newGame.jpg]]   
