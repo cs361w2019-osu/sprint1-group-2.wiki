@@ -24,11 +24,11 @@ Top 3:
 **Connor 1 - Alerts/Win**
 
     Justin - Alerts create a very direct change to the flow of the game
-    Race - The idea of popping up alerts for a placement error and to announce a winner continues 
-    the theme of simplicity and ease of use for any user.
+    Race - The idea of popping up alerts for a placement error and to announce a winner 
+    continues the theme of simplicity and ease of use for any user.
 **Justin 1 - new game**
 
     Justin - Seeing only your board allows for easier directions
     Race - The inclusion of only one visible board for the user to initially place ships 
-    is important because it eliminates any possibility of confusion and draws the user away from 
-    unnecessarily worrying about the opponent's board. 
+    is important because it eliminates any possibility of confusion and draws the user away 
+    from unnecessarily worrying about the opponent's board. 
