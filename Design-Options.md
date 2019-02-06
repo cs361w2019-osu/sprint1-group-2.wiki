@@ -16,12 +16,12 @@ Race 3. ![](https://github.com/cs361w2019-osu/sprint1-group-2/blob/master/images
 
 Top 3:
 
-**Race 2 - mid game
+**Race 2 - mid game**
 
     Justin - This is a direct and simple interface
-**Connor 1 - Alerts/Win
+**Connor 1 - Alerts/Win**
 
     Justin - Alerts create a very direct change to the flow of the game
-**Justin 1 - new game
+**Justin 1 - new game**
 
     Justin - Seeing only your board allows for easier directions
