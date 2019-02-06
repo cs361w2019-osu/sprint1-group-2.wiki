@@ -19,9 +19,12 @@ Top 3:
 **Race 2 - mid game**
 
     Justin - This is a direct and simple interface
+    Race - The goal was a simple and intuitive UI that gives the user all the info they need, I think this does the job well.
 **Connor 1 - Alerts/Win**
 
     Justin - Alerts create a very direct change to the flow of the game
+    Race - The idea of popping up alerts for a placement error and to announce a winner continues the theme of simplicity and ease of use for any user.
 **Justin 1 - new game**
 
     Justin - Seeing only your board allows for easier directions
+    Race - The inclusion of only one visible board for the user to initially place ships is important because it eliminates any possibility of confusion and draws the user away from unnecessarily worrying about the opponent's board. 
