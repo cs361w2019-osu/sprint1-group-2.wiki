@@ -56,3 +56,5 @@ Top 3 Choices:
     already been placed and which ones need to be placed. 
 
 **Hunter - Not Sure**
+## FINAL DESIGN ##
+![](https://github.com/cs361w2019-osu/sprint1-group-2/blob/master/images/02071901.PDF)
