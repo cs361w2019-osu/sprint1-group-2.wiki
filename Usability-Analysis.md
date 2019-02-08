@@ -2,7 +2,7 @@
 
 **Learnability**: How easy is it for users to accomplish basic tasks the first time they encounter the design?
 
-
+While their is no instructions page there is also very little to do and the alerts will assist in fixing wrong user actions quickly.
 
 **Efficiency**: Once users have learned the design, how quickly can they perform tasks?
 
