@@ -12,3 +12,9 @@ As a user I want to be able to use the "sonar pulse" special attack to reveal a 
 * I want to be able to use only two of these per game, no more
 * I want to only be able to use the sonar pulse only after at least one enemy ship has been successfully sunk
 * I want captain's quarters to remain hidden after the pulse has gone off
+
+## Correctness
+As a user I want everything to be functioning properly to make the gameplay and flow seem as smooth as possible
+* I want all conditions in the above stories to be testable, and for said conditions to pass those tests
+* I want the UI and appearance of the game (along with the newly incorporated features) to remain simple and stylish
+* I want the newly incorporated features to be implemented in a clear, streamlined way so that there's no confusion
